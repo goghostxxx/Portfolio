@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel | Frontend Web Developer</title>
+    <meta name="description" content="Daniel - Frontend Web Developer specializing in responsive, modern, and performance-focused web applications.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="progress-bar"></div>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <h3 class="logo">Daniel</h3>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu">☰</button>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="theme-toggle" aria-label="Toggle light/dark mode">🌙</button></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="sidebar" id="sidebar">
+    <button class="close-sidebar" id="close-sidebar" aria-label="Close sidebar">&times;</button>
+    <ul class="sidebar-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle-sidebar" aria-label="Toggle light/dark mode">🌙</button></li>
+    </ul>
+</div>
+
+<header class="hero">
+    <div class="container">
+        <h1>Daniel</h1>
+        <h2><span id="typing"></span><span class="cursor"></span></h2>
+        <p>I build responsive, clean, and performance-focused websites using modern web technologies.</p>
+        <div class="cta-buttons">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+    </div>
+</header>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            I'm a self-driven web developer with strong foundations in HTML, CSS, JavaScript, React, and TailwindCSS.
+            I focus on building clean UI, responsive layouts, and real-world business solutions.
+        </p>
+
+        <div class="skills">
+            <div class="skill">
+                <p>HTML5 & Semantic Structure</p>
+                <div class="bar"><div class="fill" data-width="95"></div></div>
+            </div>
+            <div class="skill">
+                <p>Modern CSS (Flexbox, Grid, Animations)</p>
+                <div class="bar"><div class="fill" data-width="90"></div></div>
+            </div>
+            <div class="skill">
+                <p>JavaScript (ES6+)</p>
+                <div class="bar"><div class="fill" data-width="85"></div></div>
+            </div>
+            <div class="skill">
+                <p>Responsive Design</p>
+                <div class="bar"><div class="fill" data-width="85"></div></div>
+            </div>
+            <div class="skill">
+                <p>Git & GitHub</p>
+                <div class="bar"><div class="fill" data-width="90"></div></div>
+            </div>
+            <div class="skill">
+                <p>Performance Optimization</p>
+                <div class="bar"><div class="fill" data-width="85"></div></div>
+            </div>
+            <div class="skill">
+                <p>React</p>
+                <div class="bar"><div class="fill" data-width="85"></div></div>
+            </div>
+            <div class="skill">
+                <p>TailwindCSS</p>
+                <div class="bar"><div class="fill" data-width="85"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section alt">
+    <div class="container">
+        <h2>Selected Projects</h2>
+
+        <div class="project-card">
+            <img src="./images/elicris.png" alt="Elicris Place website" loading="lazy">
+            <h3>Elicris Place</h3>
+            <p>A hotel & Airbnb-style website with responsive layout and booking UI.</p>
+            <div class="project-links">
+                <a href="https://elicrisplace.vercel.app" target="_blank" rel="noopener noreferrer" class="btn primary">View Project</a>
+                <a href="https://github.com/goghostxxx/elicrisplace" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="./images/realestate.png" alt="Real Estate Project website" loading="lazy">
+            <h3>Real Estate Platform</h3>
+            <p>A property listing platform with image galleries and mobile responsiveness.</p>
+            <div class="project-links">
+                <a href="https://realestateproject-five.vercel.app" target="_blank" rel="noopener noreferrer" class="btn primary">View Project</a>
+                <a href="https://github.com/goghostxxx/realestateproject" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="./images/yourbusiness.png" alt="Your Business website" loading="lazy">
+            <h3>Your Business</h3>
+            <p>A responsive business landing page built with semantic HTML and clean CSS.</p>
+            <div class="project-links">
+                <a href="https://businesswebsite-six.vercel.app" target="_blank" rel="noopener noreferrer" class="btn primary">View Project</a>
+                <a href="https://github.com/goghostxxx/businesswebsite" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="./images/ecommerce.png" alt="E-commerce website" loading="lazy">
+            <h3>E-COMMERCE</h3>
+            <p>An e-commerce business page built with React and TailwindCSS.</p>
+            <div class="project-links">
+                <a href="https://e-commerce-store-psi-murex.vercel.app" target="_blank" rel="noopener noreferrer" class="btn primary">View Project</a>
+                <a href="https://github.com/goghostxxx/mystore" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="contact" class="section">
+    <div class="container">
+        <h2>Let's Work Together</h2>
+        <p>If you're looking for a developer who builds clean, modern, and responsive interfaces — let's connect.</p>
+
+        <div class="contact-info">
+            <p>Email: <a href="mailto:only1kmz@gmail.com">only1kmz@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/goghostxxx" target="_blank" rel="noopener noreferrer">github.com/goghostxxx</a></p>
+            <p>WhatsApp: <a href="https://wa.me/2348131125801" target="_blank" rel="noopener noreferrer">+2348131125801</a></p>
+            <p>Call: <a href="tel:+2348103798237">+2348103798237</a></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Daniel. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
